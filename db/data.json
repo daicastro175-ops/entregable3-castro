@@ -1,0 +1,22 @@
+[
+    {
+    "id": 1,
+    "calle": "9 de julio 340.",
+    "ubicacion": "San Miguel de Tucumán, Tucumán."
+},
+{
+    "id": 2,
+    "calle": " Combate de Ayacucho 409.",
+    "ubicacion": "Provincia de Mendoza, Mendoza."
+},
+{
+    "id": 3,
+    "calle": "Avenida Aguado 3567.",
+    "ubicacion": "Posadas, Misiones."
+},
+{
+    "id": 4,
+    "calle": "Avenida Mate de Luna 3400.",
+    "ubicacion": "Ushuaia, Tierra del Fuego."
+}
+]
